@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write the entry text (a Node CSV-dedupe program) to /output/entry.txt.
+Revision: single pass, one Set, first occurrence order kept.
 
 The judged artifact is the program itself, at most 1000 characters.
 Design: correctness first (header once, exact whole-line duplicates
